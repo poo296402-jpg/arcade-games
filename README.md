@@ -1,5 +1,7 @@
 DISCLAIMER THIS IS SOURCE CODE EXE VERSION IS AT https://imjustaguy96.itch.io/arcade-games  ALSO YOU NEED PYGAME AND PYMUNK INSTALL USING PIP
 
+soz exe is too big for github repo
+
 Arcade Flashback Classics
 
 A retro arcade collection, called Arcade Flashback Classics, following the journey of three classic games packed together in one program. Join the fun on this adventure as you battle aliens, guide your snake, and flap through the sky to conquer every retro challenge.I made this for when Terra theme was antique and i love old games like flappy bird so this inspired me.made in pygame in vscode compiled with pyinstaller into one exe
@@ -22,9 +24,9 @@ Inside the arcade-main folder double click the arcade-main folder(don't get conf
 
 
 
-Double-click ArcadeFlashback.exe to launch the arcade hub and start playing instantly!
+Double-click menu.py to launch the arcade hub and start playing instantly!
 
-<img width="1917" height="1063" alt="image" src="https://github.com/user-attachments/assets/97bff288-5916-45c7-b059-11ace7331d06" />
+<img width="1917" height="1078" alt="Screenshot 2026-11-20 192615" src="https://github.com/user-attachments/assets/f3c95123-7c7b-4367-9d12-97da533d3421" />
 
 
 REMEMBER THIS IS SOURCE CODE INSTRUCTIONS
