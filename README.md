@@ -1,6 +1,4 @@
-DISCLAIMER THIS IS SOURCE CODE EXE VERSION IS AT https://imjustaguy96.itch.io/arcade-games  ALSO YOU NEED PYGAME AND PYMUNK INSTALL USING PIP
-
-soz exe is too big for github repo
+DISCLAIMER THIS IS SOURCE CODE EXE VERSION IS AT https://imjustaguy96.itch.io/arcade-games
 
 Arcade Flashback Classics
 
